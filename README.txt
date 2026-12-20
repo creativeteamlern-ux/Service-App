@@ -1,1 +1,3 @@
 Public UI demo only. Host all files together on a static host. Start at login.html (index redirects). Customer 0000000001 / CustomerDemo123!; Employee EMP-DEMO-01 / EmployeeDemo123!; Admin ADM-DEMO-01 / AdminDemo123!. Credentials and role checks are client-side and bypassable. Do not enter real personal data or job photos. Bookings are browser-local, not shared across devices. Log out from Profile to switch accounts. No Google Sheets or n8n connection.
+
+V0.13: login role selection automatically fills the public demo credentials. Login fields are read-only on the demo login screen. The CLIENT DEMO header badge was replaced in V0.14 by a fixed, semi-transparent seal at one-third of the viewport height on all four pages. It does not intercept pointer interactions.
